@@ -1,0 +1,1237 @@
+{
+  "themes": [
+    {
+      "id": "correctness",
+      "title": "Correctness",
+      "summary": "Build grammatically sound, properly punctuated, accurately spelled sentences.",
+      "lesson": [
+        "Verbs and tenses: Match verb mood and tense to meaning, avoid 'would' inside 'if' clauses, use the subjunctive ('were' or base form) for demands and hypotheticals, and distinguish transitive pairs (lay/lie, raise/rise, set/sit).",
+        "Agreement: Ignore interrupting phrases such as 'along with' or 'as well as'; treat 'each', 'everyone', and 'the number of' as singular, and 'a number of' as plural.",
+        "Pronouns: Match every pronoun to a clear antecedent in number, use subjective case after implied comparisons ('taller than she'), omit apostrophes from possessive pronouns ('its', 'their', 'whose'), and choose 'who' for people.",
+        "Modifiers: Place descriptive phrases right next to the word they modify, distinguish 'fewer' (countable) from 'less' (uncountable), and avoid double comparatives or double negatives.",
+        "Parallel structure: Give items in a series or correlative pair ('not only…but also', 'both…and') the same grammatical form.",
+        "Fragments and run-ons: Ensure every sentence has an independent clause; fix comma splices with a period, a semicolon, a coordinating conjunction, or subordination—never a bare comma before 'however'.",
+        "Punctuation: Use commas around nonrestrictive phrases only, place semicolons between closely linked independent clauses, put colons after complete statements, and keep American periods and commas inside quotation marks.",
+        "Capitalization: Capitalize proper nouns, specific titles used with names, and historical eras, but keep general academic fields, seasons, and centuries lowercase.",
+        "Spelling: Watch high-frequency test traps such as 'accommodate', 'judgment', 'separate', 'occurrence', and homonym pairs like 'affect/effect', 'complement/compliment', and 'principal/principle'."
+      ]
+    },
+    {
+      "id": "clarity",
+      "title": "Clarity",
+      "summary": "Arrange ideas directly so readers understand every claim on the first pass.",
+      "lesson": [
+        "Keep sentence order direct: Favor subject–verb–object flow over tangled interruptions that separate a verb from its subject.",
+        "Anchor every pronoun: Never leave 'this', 'that', 'it', or 'which' referring vaguely to an entire preceding clause; add a concrete noun such as 'this delay' or 'this policy'.",
+        "Eliminate ambiguity: Position modifying phrases and pronouns so only one reasonable reading is possible.",
+        "Cut fuzzy qualifiers: Replace vague fillers like 'somewhat', 'lots of', or 'kind of' with measurable or concrete descriptions.",
+        "Untangle stacked clauses: Split overloaded sentences with multiple 'that' or 'which' clauses into clean, readable statements."
+      ]
+    },
+    {
+      "id": "concision",
+      "title": "Concision",
+      "summary": "Say more with fewer words by trimming bloat, expletives, and redundancies.",
+      "lesson": [
+        "Replace wordy phrases: Swap 'due to the fact that' for 'because', 'in order to' for 'to', 'at this point in time' for 'now', and 'in the event that' for 'if'.",
+        "Cut expletive openings: Rewrite 'there is' and 'it is' starts so the real actor and action lead the sentence.",
+        "Remove redundancies: Trim doubled meanings such as 'end result', 'refer back', 'new initiative', 'serious crisis', and 'few in number'.",
+        "Tighten clauses into phrases: Reduce unnecessary 'who is' or 'which are' relative clauses to sharp adjectives or nouns.",
+        "Prefer single verbs over noun phrases: Write 'evaluated' rather than 'conducted an evaluation of'."
+      ]
+    },
+    {
+      "id": "exact-words",
+      "title": "Exact words",
+      "summary": "Choose precise nouns, verbs, and modifiers that capture your exact meaning.",
+      "lesson": [
+        "Replace 'very + adjective': Choose a stronger single word such as 'exhausted' instead of 'very tired' or 'compelling' instead of 'very convincing'.",
+        "Upgrade generic verbs: Replace vague verbs like 'do', 'make', 'get', or 'have' with specific actions such as 'enact', 'revise', 'secure', or 'exhibit'.",
+        "Name concrete concepts: Write 'budget shortfalls' or 'lab bottlenecks' instead of 'problems with money' or 'issues in the lab'.",
+        "Match nuance accurately: Pick the word whose connotation fits the context (for instance, 'skeptical' rather than 'cynical' for evidence-based doubt).",
+        "Avoid near-miss idioms: Verify that a chosen phrase means what your argument requires, not merely something similar."
+      ]
+    },
+    {
+      "id": "tone",
+      "title": "Tone",
+      "summary": "Maintain a formal, measured academic voice suited to analytical essays.",
+      "lesson": [
+        "Stay formal yet natural: Avoid slang, colloquial contractions ('gonna', 'shoulda'), and casual fillers ('okay', 'a bunch of', 'etc.').",
+        "Ditch generic intensifiers and down-toners: Drop words like 'totally', 'awfully', 'pretty much', and 'sort of' in analytical prose.",
+        "Skip pretentious jargon: Clear academic vocabulary persuades better than inflated phrases designed only to sound impressive.",
+        "Respect the reader: Avoid assuming the audience agrees with you through phrases like 'as everyone obviously knows'.",
+        "Moderate personal pronouns: Use 'I' sparingly in issue essays and avoid overly stiff, repetitive uses of 'one'."
+      ]
+    },
+    {
+      "id": "consistency",
+      "title": "Consistency",
+      "summary": "Keep your level of formality, attitude, and point of view steady throughout.",
+      "lesson": [
+        "Lock your register: Do not jump from scholarly phrasing to casual slang inside the same sentence or paragraph.",
+        "Maintain one point of view: Avoid shifting mid-argument among 'I', 'you', 'one', 'we', and 'they'.",
+        "Keep attitude steady: Present critiques seriously and respectfully rather than swinging from objective analysis to sarcasm.",
+        "Align tense across related clauses: Keep verb tenses consistent unless a real shift in time demands a change.",
+        "Use uniform terminology: Stick with one clear label for a recurring concept instead of confusingly relabeling it."
+      ]
+    },
+    {
+      "id": "assertiveness",
+      "title": "Assertiveness",
+      "summary": "State claims with confidence and precision rather than hedging or shouting.",
+      "lesson": [
+        "Cut excessive hedging: Drop timid stacks like 'in my humble opinion, it might perhaps seem' and state the thesis cleanly.",
+        "Avoid overstatement: Temper absolutes like 'always proves' or 'completely ruins' with defensible, evidence-backed claims.",
+        "Favor active voice: Make the actor perform the verb ('The committee rejected the plan') unless passive voice genuinely serves emphasis.",
+        "Eliminate needless self-reference: Replace 'I believe the data suggests' with 'The data suggests' when the claim is already clearly yours.",
+        "Use analytical verbs: Strengthen critiques with precise verbs such as 'overlook', 'conflate', 'underestimate', 'assume', and 'misconstrue'."
+      ]
+    },
+    {
+      "id": "vividness",
+      "title": "Vividness",
+      "summary": "Keep readers engaged by varying sentence rhythm, structure, and diction.",
+      "lesson": [
+        "Vary sentence length: Follow a longer, nuanced explanation with a brief, decisive sentence for emphasis.",
+        "Mix sentence structures: Alternate simple, compound, complex, and compound-complex forms rather than repeating one pattern.",
+        "Vary openings: Begin sentences with transitions, introductory phrases, or dependent clauses instead of starting every line with the subject.",
+        "Avoid echoing key words: Substitute accurate synonyms or tighten references when the same noun or verb crowds adjacent clauses.",
+        "Use crisp rhythm: Pair parallel elements or well-placed dashes sparingly to highlight key contrasts."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "theme": "correctness",
+      "topic": "verbs and tenses",
+      "prompt": "Choose the grammatically correct sentence.",
+      "options": [
+        "If the board would have reviewed the audit earlier, it could have prevented the shortfall.",
+        "If the board had reviewed the audit earlier, it could have prevented the shortfall.",
+        "If the board reviewed the audit earlier, it could have prevented the shortfall.",
+        "If the board would review the audit earlier, it could prevent the shortfall."
+      ],
+      "answer": 1,
+      "explanation": "In a past-contrary-to-fact conditional, the 'if' clause takes the past perfect ('had reviewed'), not 'would have' or simple past."
+    },
+    {
+      "theme": "correctness",
+      "topic": "verbs and tenses",
+      "prompt": "Select the option that uses the correct verb form.",
+      "options": [
+        "The committee recommended that the director submits a revised timeline by Friday.",
+        "The committee recommended that the director submitted a revised timeline by Friday.",
+        "The committee recommended that the director submit a revised timeline by Friday.",
+        "The committee recommended that the director submitting a revised timeline by Friday."
+      ],
+      "answer": 2,
+      "explanation": "Verbs of recommendation, demand, or urgency followed by 'that' require the bare subjunctive form ('submit')."
+    },
+    {
+      "theme": "correctness",
+      "topic": "verbs and tenses",
+      "prompt": "Which sentence correctly uses 'lie' or 'lay'?",
+      "options": [
+        "After the briefing, the signed contracts laid on the conference table all afternoon.",
+        "After the briefing, the signed contracts lay on the conference table all afternoon.",
+        "After the briefing, the signed contracts lain on the conference table all afternoon.",
+        "After the briefing, the signed contracts lied on the conference table all afternoon."
+      ],
+      "answer": 1,
+      "explanation": "The intransitive verb 'lie' (to rest or recline) has the simple past tense 'lay'. 'Laid' is the past tense of the transitive verb 'lay' (to place something down)."
+    },
+    {
+      "theme": "correctness",
+      "topic": "verbs and tenses",
+      "prompt": "Pick the sentence with the proper gerund or infinitive construction.",
+      "options": [
+        "The consultant avoided to speculate about the merger before seeing the quarterly filings.",
+        "The consultant avoided speculate about the merger before seeing the quarterly filings.",
+        "The consultant avoided speculating about the merger before seeing the quarterly filings.",
+        "The consultant avoided of speculating about the merger before seeing the quarterly filings."
+      ],
+      "answer": 2,
+      "explanation": "The verb 'avoid' takes a gerund ('speculating'), not an infinitive ('to speculate')."
+    },
+    {
+      "theme": "correctness",
+      "topic": "verbs and tenses",
+      "prompt": "Choose the sentence that correctly expresses a hypothetical condition.",
+      "options": [
+        "Were the city to expand its bus lanes, commute times would likely decline.",
+        "Was the city to expand its bus lanes, commute times will likely decline.",
+        "If the city was expanding its bus lanes, commute times would likely have declined.",
+        "If the city were expanding its bus lanes, commute times will likely decline."
+      ],
+      "answer": 0,
+      "explanation": "Inverted subjunctive 'Were the city to expand' pairs cleanly with the conditional result 'would likely decline'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "agreement",
+      "prompt": "Choose the sentence with correct subject-verb agreement.",
+      "options": [
+        "The lead economist, along with three research analysts, are presenting the forecast.",
+        "The lead economist, along with three research analysts, is presenting the forecast.",
+        "The lead economist, along with three research analysts, were presenting the forecast.",
+        "The lead economist, along with three research analysts, have presented the forecast."
+      ],
+      "answer": 1,
+      "explanation": "Parenthetical phrases introduced by 'along with' do not change the grammatical number of the singular subject 'economist'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "agreement",
+      "prompt": "Select the grammatically correct sentence.",
+      "options": [
+        "Neither the regional managers nor the chief accountant have approved the expense report.",
+        "Neither the regional managers nor the chief accountant are approving the expense report.",
+        "Neither the regional managers nor the chief accountant has approved the expense report.",
+        "Neither the regional managers nor the chief accountant were approving the expense report."
+      ],
+      "answer": 2,
+      "explanation": "With 'neither…nor', the verb agrees with the subject closer to it; 'chief accountant' is singular, so 'has' is correct."
+    },
+    {
+      "theme": "correctness",
+      "topic": "agreement",
+      "prompt": "Which sentence correctly uses 'a number of' and 'the number of'?",
+      "options": [
+        "The number of applicants with coding experience have doubled since last year.",
+        "A number of applicants with coding experience has requested an interview extension.",
+        "The number of applicants with coding experience has doubled since last year.",
+        "The number of applicants with coding experience were doubling since last year."
+      ],
+      "answer": 2,
+      "explanation": "'The number of' refers to a single count and takes a singular verb ('has'), whereas 'a number of' means 'several' and takes a plural verb."
+    },
+    {
+      "theme": "correctness",
+      "topic": "agreement",
+      "prompt": "Choose the correct verb agreement with an indefinite pronoun.",
+      "options": [
+        "Each of the proposed zoning reforms carry distinct fiscal risks.",
+        "Each of the proposed zoning reforms carries distinct fiscal risks.",
+        "Each of the proposed zoning reforms are carrying distinct fiscal risks.",
+        "Each of the proposed zoning reforms were carrying distinct fiscal risks."
+      ],
+      "answer": 1,
+      "explanation": "'Each' is always singular regardless of the plural noun inside the prepositional phrase 'of the proposed zoning reforms'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "agreement",
+      "prompt": "Select the best sentence under standard American usage.",
+      "options": [
+        "The jury have reached its verdict after six hours of deliberation.",
+        "The jury has reached its verdict after six hours of deliberation.",
+        "The jury are reaching their verdict after six hours of deliberation.",
+        "The jury were reaching its verdict after six hours of deliberation."
+      ],
+      "answer": 1,
+      "explanation": "In American English, a collective noun acting as a single unit ('jury') takes a singular verb ('has') and singular pronoun ('its')."
+    },
+    {
+      "theme": "correctness",
+      "topic": "pronouns",
+      "prompt": "Choose the sentence with the correct pronoun case.",
+      "options": [
+        "Between you and I, the revised pricing model leaves very little margin for error.",
+        "Between you and me, the revised pricing model leaves very little margin for error.",
+        "Between yourself and I, the revised pricing model leaves very little margin for error.",
+        "Between you and myself, the revised pricing model leaves very little margin for error."
+      ],
+      "answer": 1,
+      "explanation": "Objects of the preposition 'between' must be in the objective case: 'you and me'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "pronouns",
+      "prompt": "Select the grammatically correct comparison.",
+      "options": [
+        "Although Maya joined the firm more recently, she briefs clients more thoroughly than him.",
+        "Although Maya joined the firm more recently, she briefs clients more thoroughly than he.",
+        "Although Maya joined the firm more recently, she briefs clients more thoroughly than himself.",
+        "Although Maya joined the firm more recently, she briefs clients more thoroughly than his."
+      ],
+      "answer": 1,
+      "explanation": "Complete the implied verb to test the case: 'more thoroughly than he [briefs clients]'. Subjective 'he' is correct."
+    },
+    {
+      "theme": "correctness",
+      "topic": "pronouns",
+      "prompt": "Which sentence maintains proper pronoun-antecedent agreement?",
+      "options": [
+        "Every analyst must verify their assumptions before publishing a forecast.",
+        "Every analyst must verify his or her assumptions before publishing a forecast.",
+        "Every analyst must verify our assumptions before publishing a forecast.",
+        "Every analyst must verify your assumptions before publishing a forecast."
+      ],
+      "answer": 1,
+      "explanation": "In formal GMAT/GRE grammar, singular 'every analyst' requires a singular possessive pronoun ('his or her') rather than 'their'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "pronouns",
+      "prompt": "Choose the correct possessive form.",
+      "options": [
+        "The museum expanded it's archive wing after receiving a generous endowment.",
+        "The museum expanded its' archive wing after receiving a generous endowment.",
+        "The museum expanded its archive wing after receiving a generous endowment.",
+        "The museum expanded their archive wing after receiving a generous endowment."
+      ],
+      "answer": 2,
+      "explanation": "'Its' is the singular possessive pronoun and never takes an apostrophe. 'It's' means 'it is' or 'it has'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "pronouns",
+      "prompt": "Pick the sentence that correctly uses 'who' or 'whom'.",
+      "options": [
+        "The panel interviewed three candidates whom they believed could lead the turnaround.",
+        "The panel interviewed three candidates who they believed could lead the turnaround.",
+        "The panel interviewed three candidates which they believed could lead the turnaround.",
+        "The panel interviewed three candidates whose they believed could lead the turnaround."
+      ],
+      "answer": 1,
+      "explanation": "Ignore the parenthetical 'they believed': the pronoun serves as the subject of 'could lead', so subjective 'who' is required."
+    },
+    {
+      "theme": "correctness",
+      "topic": "modifiers",
+      "prompt": "Select the sentence free of a dangling modifier.",
+      "options": [
+        "Reviewing the quarterly sales logs, several billing discrepancies appeared immediately.",
+        "Reviewing the quarterly sales logs, the auditor noticed several billing discrepancies immediately.",
+        "Reviewing the quarterly sales logs, it became clear that several billing discrepancies existed.",
+        "Reviewing the quarterly sales logs, the data showed several billing discrepancies immediately."
+      ],
+      "answer": 1,
+      "explanation": "An introductory participial phrase must immediately precede the person or thing performing that action; 'the auditor' is the one reviewing the logs."
+    },
+    {
+      "theme": "correctness",
+      "topic": "modifiers",
+      "prompt": "Choose the sentence that correctly uses 'fewer' or 'less'.",
+      "options": [
+        "Automation led to less assembly defects and fewer downtime across both shifts.",
+        "Automation led to fewer assembly defects and less downtime across both shifts.",
+        "Automation led to fewer assembly defects and fewer downtime across both shifts.",
+        "Automation led to less assembly defects and less downtime across both shifts."
+      ],
+      "answer": 1,
+      "explanation": "Use 'fewer' with countable plural nouns ('defects') and 'less' with uncountable mass nouns ('downtime')."
+    },
+    {
+      "theme": "correctness",
+      "topic": "modifiers",
+      "prompt": "Which sentence places the modifier clearly?",
+      "options": [
+        "The senator promised to address the transit deficit in a televised speech.",
+        "In a televised speech, the senator promised to address the transit deficit.",
+        "The senator nearly promised to cut taxes by ten percent during the debate.",
+        "The senator promised to nearly eliminate taxes during the debate only."
+      ],
+      "answer": 1,
+      "explanation": "Placing 'In a televised speech' at the start removes the ambiguity of whether the speech is when she made the promise or how she will solve the deficit."
+    },
+    {
+      "theme": "correctness",
+      "topic": "modifiers",
+      "prompt": "Choose the sentence with the correct comparative form.",
+      "options": [
+        "Of the two regional distribution hubs, the coastal facility is the most efficient.",
+        "Of the two regional distribution hubs, the coastal facility is more efficient.",
+        "Of the two regional distribution hubs, the coastal facility is the more efficiently.",
+        "Of the two regional distribution hubs, the coastal facility is most more efficient."
+      ],
+      "answer": 1,
+      "explanation": "When comparing exactly two items, use the comparative degree ('more efficient'), not the superlative ('most efficient')."
+    },
+    {
+      "theme": "correctness",
+      "topic": "modifiers",
+      "prompt": "Select the correct use of 'good' and 'well'.",
+      "options": [
+        "Despite limited resources, the pilot program performed good in its first quarter.",
+        "Despite limited resources, the pilot program performed well in its first quarter.",
+        "Despite limited resources, the pilot program performed more good in its first quarter.",
+        "Despite limited resources, the pilot program had a well launch in its first quarter."
+      ],
+      "answer": 1,
+      "explanation": "'Performed' is an action verb requiring the adverb 'well' rather than the adjective 'good'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "parallel structure",
+      "prompt": "Choose the sentence with consistent parallel structure.",
+      "options": [
+        "The internship requires drafting policy memos, analyzing survey data, and to present findings.",
+        "The internship requires drafting policy memos, analyzing survey data, and presenting findings.",
+        "The internship requires drafting policy memos, to analyze survey data, and presentations.",
+        "The internship requires drafts of policy memos, analyzing survey data, and presenting findings."
+      ],
+      "answer": 1,
+      "explanation": "All three items in the list should share the same gerund form: 'drafting', 'analyzing', and 'presenting'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "parallel structure",
+      "prompt": "Select the option that balances the correlative conjunction properly.",
+      "options": [
+        "The policy will not only lower energy costs but also it will reduce emissions.",
+        "The policy will not only lower energy costs but also reduce emissions.",
+        "Not only the policy will lower energy costs, but also reduce emissions.",
+        "The policy will lower not only energy costs but also reducing emissions."
+      ],
+      "answer": 1,
+      "explanation": "Words following 'not only' and 'but also' must be grammatically parallel: 'lower energy costs' matches 'reduce emissions'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "parallel structure",
+      "prompt": "Which sentence maintains parallelism with prepositions?",
+      "options": [
+        "Trust depends on honesty in reporting, transparency in budgeting, and fairness when hiring.",
+        "Trust depends on honesty in reporting, transparency in budgeting, and being fair in hiring.",
+        "Trust depends on honesty in reporting, transparency in budgeting, and fairness in hiring.",
+        "Trust depends on honest reporting, transparency in budgeting, and fairness in hiring."
+      ],
+      "answer": 2,
+      "explanation": "Each item matches the exact pattern '[noun] in [gerund]': 'honesty in reporting', 'transparency in budgeting', and 'fairness in hiring'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "parallel structure",
+      "prompt": "Pick the sentence with a properly parallel comparison.",
+      "options": [
+        "Unlike last year's campaign, this season prioritizes retention over acquiring new buyers.",
+        "This season prioritizes retaining existing customers over acquiring new buyers.",
+        "This season prioritizes retention of customers over to acquire new buyers.",
+        "This season prioritizes retaining existing customers rather than acquisition of new buyers."
+      ],
+      "answer": 1,
+      "explanation": "Gerund phrase 'retaining existing customers' pairs cleanly and symmetrically with 'acquiring new buyers'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "parallel structure",
+      "prompt": "Choose the balanced sentence.",
+      "options": [
+        "The reviewer praised the novel for its vivid setting, its taut pacing, and memorable dialogue.",
+        "The reviewer praised the novel for its vivid setting, taut pacing, and memorable dialogue.",
+        "The reviewer praised the novel for its vivid setting, that its pacing is taut, and dialogue.",
+        "The reviewer praised the novel because its setting is vivid, its taut pacing, and memorable dialogue."
+      ],
+      "answer": 1,
+      "explanation": "Using 'its' once before the series requires all three nouns and modifiers to match: 'vivid setting, taut pacing, and memorable dialogue'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "fragments and run-ons",
+      "prompt": "Choose the sentence that correctly fixes a comma splice.",
+      "options": [
+        "Enrollment rose twelve percent, however, laboratory space remained unchanged.",
+        "Enrollment rose twelve percent; however, laboratory space remained unchanged.",
+        "Enrollment rose twelve percent however, laboratory space remained unchanged.",
+        "Enrollment rose twelve percent, however laboratory space remained unchanged."
+      ],
+      "answer": 1,
+      "explanation": "A conjunctive adverb such as 'however' cannot join two independent clauses with only a comma; use a semicolon before it and a comma after."
+    },
+    {
+      "theme": "correctness",
+      "topic": "fragments and run-ons",
+      "prompt": "Which option is a complete sentence rather than a fragment?",
+      "options": [
+        "Although the prototype met every durability standard during winter field testing.",
+        "Because the municipal bond carried a lower yield than comparable treasury notes.",
+        "The prototype met every durability standard during winter field testing, earning full approval.",
+        "Which explains why investors reacted cautiously to the earnings announcement."
+      ],
+      "answer": 2,
+      "explanation": "Dependent words like 'although', 'because', and 'which' create fragments when left standing alone; option C provides a complete independent clause."
+    },
+    {
+      "theme": "correctness",
+      "topic": "fragments and run-ons",
+      "prompt": "Identify the correctly joined sentence.",
+      "options": [
+        "The clinic extended evening hours, many commuters could finally schedule routine checkups.",
+        "The clinic extended evening hours; many commuters could finally schedule routine checkups.",
+        "The clinic extended evening hours many commuters could finally schedule routine checkups.",
+        "The clinic extended evening hours and, many commuters could finally schedule routine checkups."
+      ],
+      "answer": 1,
+      "explanation": "Two closely related independent clauses may be joined by a semicolon without a coordinating conjunction."
+    },
+    {
+      "theme": "correctness",
+      "topic": "fragments and run-ons",
+      "prompt": "Select the sentence with no run-on error.",
+      "options": [
+        "Demand spiked in August, consequently, suppliers raised wholesale rates.",
+        "Demand spiked in August, so suppliers raised wholesale rates.",
+        "Demand spiked in August so, suppliers raised wholesale rates.",
+        "Demand spiked in August suppliers raised wholesale rates."
+      ],
+      "answer": 1,
+      "explanation": "A comma followed by the coordinating conjunction 'so' correctly links two independent clauses."
+    },
+    {
+      "theme": "correctness",
+      "topic": "fragments and run-ons",
+      "prompt": "Choose the properly constructed sentence.",
+      "options": [
+        "The committee proposing a gradual shift toward renewable energy sources.",
+        "The committee, proposing a gradual shift toward renewable energy sources, over five years.",
+        "The committee proposed a gradual shift toward renewable energy sources over five years.",
+        "Proposed a gradual shift toward renewable energy sources over five years."
+      ],
+      "answer": 2,
+      "explanation": "A complete sentence requires a finite main verb ('proposed'), not merely a participle ('proposing') or an unattached predicate."
+    },
+    {
+      "theme": "correctness",
+      "topic": "punctuation",
+      "prompt": "Choose the sentence that uses a colon correctly.",
+      "options": [
+        "The syllabus covers: macroeconomics, monetary policy, and trade history.",
+        "The syllabus covers three core areas: macroeconomics, monetary policy, and trade history.",
+        "The syllabus covers such as: macroeconomics, monetary policy, and trade history.",
+        "The syllabus includes: macroeconomics, monetary policy, and trade history."
+      ],
+      "answer": 1,
+      "explanation": "A colon must follow a complete independent clause. Do not place a colon directly after a verb like 'covers' or a phrase like 'such as'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "punctuation",
+      "prompt": "Select the sentence with accurate restrictive/nonrestrictive comma usage.",
+      "options": [
+        "My only sister, who practices cardiology in Denver, is visiting next week.",
+        "My only sister who practices cardiology in Denver is visiting next week.",
+        "My only sister, who practices cardiology in Denver is visiting next week.",
+        "My only sister who practices cardiology in Denver, is visiting next week."
+      ],
+      "answer": 0,
+      "explanation": "Because 'my only sister' already uniquely identifies the person, the 'who' clause is nonrestrictive and must be set off by a pair of commas."
+    },
+    {
+      "theme": "correctness",
+      "topic": "punctuation",
+      "prompt": "Which sentence punctuates a complex list correctly?",
+      "options": [
+        "The tour stops in Austin, Texas, Portland, Oregon, and Boise, Idaho.",
+        "The tour stops in Austin, Texas; Portland, Oregon; and Boise, Idaho.",
+        "The tour stops in Austin Texas; Portland Oregon; and Boise Idaho.",
+        "The tour stops in Austin, Texas: Portland, Oregon: and Boise, Idaho."
+      ],
+      "answer": 1,
+      "explanation": "When list items contain internal commas, separate the items with semicolons so the reader can parse the groupings cleanly."
+    },
+    {
+      "theme": "correctness",
+      "topic": "punctuation",
+      "prompt": "Choose the correctly punctuated apostrophe sentence.",
+      "options": [
+        "The childrens' museum redesigned its exhibit halls during the 1990's.",
+        "The children's museum redesigned its exhibit halls during the 1990s.",
+        "The childrens museum redesigned it's exhibit halls during the 1990s.",
+        "The children's museum redesigned its exhibit hall's during the 1990's."
+      ],
+      "answer": 1,
+      "explanation": "Irregular plural 'children' takes apostrophe-s ('children's'). Plural decades like '1990s' take no apostrophe."
+    },
+    {
+      "theme": "correctness",
+      "topic": "punctuation",
+      "prompt": "Select the sentence using American quotation-mark punctuation correctly.",
+      "options": [
+        "The report called the rollout \"remarkably smooth\", yet several users disagreed.",
+        "The report called the rollout \"remarkably smooth,\" yet several users disagreed.",
+        "The report called the rollout \"remarkably smooth\"; yet several users disagreed.",
+        "The report asked \"whether the rollout was smooth?\""
+      ],
+      "answer": 1,
+      "explanation": "In American English, commas and periods belong inside closing quotation marks, while semicolons and colons go outside."
+    },
+    {
+      "theme": "correctness",
+      "topic": "capitalization",
+      "prompt": "Choose the sentence with correct capitalization of academic subjects.",
+      "options": [
+        "Next semester, Elena is studying Economics, History, and spanish literature.",
+        "Next semester, Elena is studying economics, history, and Spanish literature.",
+        "Next semester, Elena is studying Economics, history, and Spanish Literature.",
+        "Next semester, Elena is studying economics, History, and Spanish literature."
+      ],
+      "answer": 1,
+      "explanation": "General academic subjects ('economics', 'history') stay lowercase; nationalities and languages ('Spanish') are always capitalized."
+    },
+    {
+      "theme": "correctness",
+      "topic": "capitalization",
+      "prompt": "Select the sentence that capitalizes titles correctly.",
+      "options": [
+        "Every Senator must disclose outside income, including Senator Alvarez.",
+        "Every senator must disclose outside income, including Senator Alvarez.",
+        "Every senator must disclose outside income, including senator Alvarez.",
+        "Every Senator must disclose outside income, including senator Alvarez."
+      ],
+      "answer": 1,
+      "explanation": "Lowercase general titles ('every senator'), and capitalize a formal title when it immediately precedes a person's name ('Senator Alvarez')."
+    },
+    {
+      "theme": "correctness",
+      "topic": "capitalization",
+      "prompt": "Which sentence capitalizes seasons and historical periods properly?",
+      "options": [
+        "Our seminar on the Renaissance begins next Autumn and covers the Fourteenth Century.",
+        "Our seminar on the Renaissance begins next autumn and covers the fourteenth century.",
+        "Our seminar on the renaissance begins next autumn and covers the fourteenth century.",
+        "Our seminar on the Renaissance begins next Autumn and covers the fourteenth century."
+      ],
+      "answer": 1,
+      "explanation": "Capitalize recognized historical eras ('Renaissance'), but keep seasons ('autumn') and numbered centuries ('fourteenth century') lowercase."
+    },
+    {
+      "theme": "correctness",
+      "topic": "capitalization",
+      "prompt": "Choose the correctly capitalized institutional name.",
+      "options": [
+        "She transferred to The University Of Michigan to finish her degree.",
+        "She transferred to the University of Michigan to finish her degree.",
+        "She transferred to the university of Michigan to finish her degree.",
+        "She transferred to The University of Michigan to finish her degree."
+      ],
+      "answer": 1,
+      "explanation": "Mid-sentence articles ('the') and short prepositions ('of') remain lowercase inside institutional names."
+    },
+    {
+      "theme": "correctness",
+      "topic": "capitalization",
+      "prompt": "Pick the sentence with correct indirect-quotation capitalization.",
+      "options": [
+        "The spokesperson emphasized that \"Transparency remains our top priority.\"",
+        "The spokesperson emphasized that \"transparency remains our top priority.\"",
+        "The spokesperson emphasized That transparency remains our top priority.",
+        "The spokesperson emphasized that transparency remains our Top Priority."
+      ],
+      "answer": 1,
+      "explanation": "When a quoted phrase is woven smoothly into your sentence with 'that' rather than set off as a standalone direct quote, start it lowercase."
+    },
+    {
+      "theme": "correctness",
+      "topic": "spelling",
+      "prompt": "Select the sentence with no spelling errors.",
+      "options": [
+        "The hotel can accomodate forty guests, which is fortunate for the seperate workshops.",
+        "The hotel can accommodate forty guests, which is fortunate for the separate workshops.",
+        "The hotel can accommodate forty guests, which is fortunate for the seperate workshops.",
+        "The hotel can accomodate forty guests, which is fortunate for the separate workshops."
+      ],
+      "answer": 1,
+      "explanation": "'Accommodate' has double 'c' and double 'm'; 'separate' has an 'a' in the middle."
+    },
+    {
+      "theme": "correctness",
+      "topic": "spelling",
+      "prompt": "Choose the correct homonym pair.",
+      "options": [
+        "The new zoning rule will effect downtown traffic, though its long-term affect is unclear.",
+        "The new zoning rule will affect downtown traffic, though its long-term effect is unclear.",
+        "The new zoning rule will affect downtown traffic, though its long-term affect is unclear.",
+        "The new zoning rule will effect downtown traffic, though its long-term effect is unclear."
+      ],
+      "answer": 1,
+      "explanation": "As a verb meaning 'to influence', use 'affect'. As a noun meaning 'a result', use 'effect'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "spelling",
+      "prompt": "Which sentence uses 'principal' and 'principle' correctly?",
+      "options": [
+        "The school principle defended the core principal of open inquiry.",
+        "The school principal defended the core principle of open inquiry.",
+        "The school principle defended the core principle of open inquiry.",
+        "The school principal defended the core principal of open inquiry."
+      ],
+      "answer": 1,
+      "explanation": "'Principal' refers to the head of a school or a primary element; 'principle' means a fundamental rule or belief."
+    },
+    {
+      "theme": "correctness",
+      "topic": "spelling",
+      "prompt": "Pick the sentence with correct standard spellings.",
+      "options": [
+        "In her judgement, the occurance was noticeable enough to warrant a questionaire.",
+        "In her judgment, the occurrence was noticeable enough to warrant a questionnaire.",
+        "In her judgement, the occurrence was noticable enough to warrant a questionnaire.",
+        "In her judgment, the occurance was noticeable enough to warrant a questionaire."
+      ],
+      "answer": 1,
+      "explanation": "Standard American spelling drops the extra 'e' in 'judgment', doubles both 'c' and 'r' in 'occurrence', keeps the 'e' in 'noticeable', and doubles 'n' in 'questionnaire'."
+    },
+    {
+      "theme": "correctness",
+      "topic": "spelling",
+      "prompt": "Choose the sentence using the right word choice.",
+      "options": [
+        "The neutral judge remained uninterested in both parties' personal wealth.",
+        "The neutral judge remained disinterested in both parties' personal wealth.",
+        "The neutral judge gave a generous complement to the defense counsel.",
+        "Irregardless of the storm, the summit began on schedule."
+      ],
+      "answer": 1,
+      "explanation": "'Disinterested' means impartial; 'uninterested' means bored. Also note 'compliment' is praise and 'irregardless' is nonstandard for 'regardless'."
+    },
+    {
+      "theme": "clarity",
+      "topic": "sentence clarity",
+      "prompt": "Which revision removes the vague pronoun reference?\n\nOriginal: The council delayed the transit vote and cut park maintenance. This frustrated commuters.",
+      "options": [
+        "The council delayed the transit vote and cut park maintenance, which frustrated commuters.",
+        "The council delayed the transit vote and cut park maintenance; it frustrated commuters.",
+        "The council delayed the transit vote and cut park maintenance. This delay frustrated commuters.",
+        "The council delayed the transit vote and cut park maintenance, frustrating them."
+      ],
+      "answer": 2,
+      "explanation": "Adding a concrete noun ('This delay') clarifies exactly which action frustrated commuters instead of leaving 'This' floating ambiguously."
+    },
+    {
+      "theme": "clarity",
+      "topic": "sentence clarity",
+      "prompt": "Select the clearest version of the sentence.",
+      "options": [
+        "The memo told the manager that her assistant forgot her laptop.",
+        "The memo stated that the assistant had forgotten the manager's laptop.",
+        "It said in the memo that she forgot her laptop.",
+        "The memo explained to the manager about her forgotten laptop."
+      ],
+      "answer": 1,
+      "explanation": "Replacing the ambiguous pronouns 'her' and 'her' with specific nouns eliminates confusion over who owns the laptop."
+    },
+    {
+      "theme": "clarity",
+      "topic": "sentence clarity",
+      "prompt": "Which revision puts the subject and verb in the clearest order?",
+      "options": [
+        "The policy, drafted after months of lobbying by regional utilities and several trade groups, failed.",
+        "Drafted after months of lobbying by regional utilities and several trade groups, the policy failed.",
+        "The policy failed, it being drafted after months of lobbying by utilities.",
+        "After lobbying, the policy, by regional utilities and trade groups, finally failed."
+      ],
+      "answer": 1,
+      "explanation": "Moving the long modifying clause before the main clause keeps the subject ('the policy') directly next to its verb ('failed')."
+    },
+    {
+      "theme": "clarity",
+      "topic": "sentence clarity",
+      "prompt": "Choose the clearest replacement for the fuzzy sentence:\n\n\"There are lots of things in the plan that could somewhat hurt smaller firms.\"",
+      "options": [
+        "Several things in the plan might kind of hurt smaller firms.",
+        "Three compliance fees in the plan could raise operating costs for smaller firms.",
+        "The plan has a bunch of stuff that hurts smaller firms.",
+        "It is somewhat harmful for smaller firms because of lots of items in the plan."
+      ],
+      "answer": 1,
+      "explanation": "Concrete nouns ('three compliance fees') and a specific effect ('raise operating costs') replace vague fillers ('lots of things', 'somewhat hurt')."
+    },
+    {
+      "theme": "clarity",
+      "topic": "sentence clarity",
+      "prompt": "Which option best eliminates tangled 'that' clauses?",
+      "options": [
+        "Analysts said that they believed that the survey showed that confidence dropped.",
+        "Analysts cited the survey as evidence that consumer confidence dropped.",
+        "Analysts reported that it was shown by the survey that there was a drop.",
+        "The survey, analysts believed, was what showed that confidence had a drop."
+      ],
+      "answer": 1,
+      "explanation": "Condensing three nested 'that' clauses into a single direct statement makes the logic immediately readable."
+    },
+    {
+      "theme": "clarity",
+      "topic": "sentence clarity",
+      "prompt": "Identify the sentence with no ambiguous meaning.",
+      "options": [
+        "Visitors may photograph the statues in the courtyard without tripods.",
+        "Without tripods, visitors may photograph the statues in the courtyard.",
+        "The statues without tripods may be photographed by visitors in the courtyard.",
+        "Visitors in the courtyard may photograph the statues, which they prefer."
+      ],
+      "answer": 1,
+      "explanation": "Opening with 'Without tripods' makes clear the restriction applies to visitors, not to the statues."
+    },
+    {
+      "theme": "concision",
+      "topic": "eliminating wordiness",
+      "prompt": "Choose the most concise, accurate revision:\n\n\"Due to the fact that the server failed, the deadline was moved forward.\"",
+      "options": [
+        "Because of the fact that the server failed, the deadline was moved forward.",
+        "Because the server failed, the deadline was moved forward.",
+        "In light of the server failure occurring, the deadline was moved forward.",
+        "Owing to the reality that the server failed, the deadline was moved forward."
+      ],
+      "answer": 1,
+      "explanation": "'Because' conveys the exact same meaning as 'due to the fact that' in one crisp word."
+    },
+    {
+      "theme": "concision",
+      "topic": "eliminating wordiness",
+      "prompt": "Which sentence eliminates the redundancy?",
+      "options": [
+        "The end result of the audit was a list of new initiatives to eliminate past history errors.",
+        "The result of the audit was a list of initiatives to prevent recurring errors.",
+        "The final end result of the audit was a set of brand-new initiatives.",
+        "The audit's end result produced a list of completely new initiatives."
+      ],
+      "answer": 1,
+      "explanation": "'End result', 'new initiatives', and 'past history' all repeat meanings already built into the core noun."
+    },
+    {
+      "theme": "concision",
+      "topic": "eliminating wordiness",
+      "prompt": "Replace the expletive opening with the most concise revision:\n\n\"There are several factors that indicate the market is slowing.\"",
+      "options": [
+        "It is clear that there are several factors indicating the market is slowing.",
+        "Several factors indicate that the market is slowing.",
+        "There exist several factors which are indicating a slowing market.",
+        "The market is slowing, as there are several factors to indicate this."
+      ],
+      "answer": 1,
+      "explanation": "Dropping 'There are' and 'that' moves the true subject and verb to the front and saves four words."
+    },
+    {
+      "theme": "concision",
+      "topic": "eliminating wordiness",
+      "prompt": "Choose the tightest way to express this idea:\n\n\"In order to reduce costs at this point in time, we conducted an evaluation of vendors.\"",
+      "options": [
+        "To reduce costs now, we evaluated our vendors.",
+        "In order to reduce costs currently, we performed a vendor evaluation.",
+        "For the purpose of reducing costs at this time, we evaluated vendors.",
+        "So as to reduce costs right now, we conducted an evaluation of vendors."
+      ],
+      "answer": 0,
+      "explanation": "'To' replaces 'in order to', 'now' replaces 'at this point in time', and 'evaluated' replaces 'conducted an evaluation of'."
+    },
+    {
+      "theme": "concision",
+      "topic": "eliminating wordiness",
+      "prompt": "Select the option without unnecessary filler words.",
+      "options": [
+        "In spite of the fact that the budget was tight, the team succeeded in finishing early.",
+        "Although the budget was tight, the team finished early.",
+        "Despite the fact of the tight budget, the team managed to finish early.",
+        "Even in the event of a tight budget, the team still finished early."
+      ],
+      "answer": 1,
+      "explanation": "'Although' replaces the six-word phrase 'in spite of the fact that', and 'finished' replaces 'succeeded in finishing'."
+    },
+    {
+      "theme": "concision",
+      "topic": "eliminating wordiness",
+      "prompt": "Which revision best tightens the relative clause?",
+      "options": [
+        "Employees who are interested in the workshop should register before Monday.",
+        "Employees interested in the workshop should register before Monday.",
+        "Employees who have an interest in the workshop should register before Monday.",
+        "Those employees who are feeling interested should register for the workshop before Monday."
+      ],
+      "answer": 1,
+      "explanation": "Cutting 'who are' turns a wordy relative clause into a direct participial phrase with no loss of meaning."
+    },
+    {
+      "theme": "exact-words",
+      "topic": "precise diction",
+      "prompt": "Choose the most exact replacement for 'very angry' in an analytical essay.",
+      "options": [
+        "really mad",
+        "incensed",
+        "super upset",
+        "awfully annoyed"
+      ],
+      "answer": 1,
+      "explanation": "'Incensed' captures intense anger precisely in a single academic word, avoiding weak intensifier pairings like 'very angry'."
+    },
+    {
+      "theme": "exact-words",
+      "topic": "precise diction",
+      "prompt": "Which sentence replaces vague wording with the most exact phrase?\n\nOriginal: The inspector found problems with safety in the factory.",
+      "options": [
+        "The inspector found bad safety things in the factory.",
+        "The inspector documented four safety violations in the factory.",
+        "The inspector saw issues related to safety inside the factory.",
+        "The inspector noted stuff wrong with factory safety."
+      ],
+      "answer": 1,
+      "explanation": "'Documented four safety violations' gives a precise action and concrete noun instead of 'found problems with safety'."
+    },
+    {
+      "theme": "exact-words",
+      "topic": "precise diction",
+      "prompt": "Pick the verb that most accurately expresses gradual disappearance.",
+      "options": [
+        "The morning fog went away into the air by nine o'clock.",
+        "The morning fog got gone by nine o'clock.",
+        "The morning fog dissipated by nine o'clock.",
+        "The morning fog did a disappearance by nine o'clock."
+      ],
+      "answer": 2,
+      "explanation": "'Dissipated' accurately conveys dispersing and fading away, far more exact than 'went away into the air'."
+    },
+    {
+      "theme": "exact-words",
+      "topic": "precise diction",
+      "prompt": "Choose the word with the right connotation for evidence-based doubt.",
+      "options": [
+        "Economists remained cynical about the short-term forecast until job data arrived.",
+        "Economists remained skeptical about the short-term forecast until job data arrived.",
+        "Economists remained bitter about the short-term forecast until job data arrived.",
+        "Economists remained suspiciously negative about the short-term forecast until job data arrived."
+      ],
+      "answer": 1,
+      "explanation": "'Skeptical' implies healthy, evidence-driven questioning, whereas 'cynical' implies distrust of motives."
+    },
+    {
+      "theme": "exact-words",
+      "topic": "precise diction",
+      "prompt": "Select the most precise verb for introducing a new regulation.",
+      "options": [
+        "The agency made a new emission standard last April.",
+        "The agency enacted a new emission standard last April.",
+        "The agency did a new emission standard last April.",
+        "The agency got a new emission standard going last April."
+      ],
+      "answer": 1,
+      "explanation": "'Enacted' is the precise legal and policy verb for putting a regulation into effect."
+    },
+    {
+      "theme": "exact-words",
+      "topic": "precise diction",
+      "prompt": "Which sentence replaces 'very important' most effectively?",
+      "options": [
+        "Reliable broadband access is really big for rural clinics.",
+        "Reliable broadband access is essential for rural clinics.",
+        "Reliable broadband access is super necessary for rural clinics.",
+        "Reliable broadband access is pretty key for rural clinics."
+      ],
+      "answer": 1,
+      "explanation": "'Essential' communicates critical necessity cleanly without informal intensifiers."
+    },
+    {
+      "theme": "tone",
+      "topic": "academic register",
+      "prompt": "Which sentence maintains the most appropriate tone for a GRE/GMAT essay?",
+      "options": [
+        "Honestly, the author's argument is totally flawed and kind of lazy.",
+        "The author's argument rests on an untested assumption about consumer behavior.",
+        "Pretty much everyone knows the author's argument misses the boat.",
+        "The author shoulda checked the facts before making such a wild claim."
+      ],
+      "answer": 1,
+      "explanation": "Analytical essays call for measured, objective critique rather than slang ('misses the boat'), contractions ('shoulda'), or casual down-toners ('kind of')."
+    },
+    {
+      "theme": "tone",
+      "topic": "academic register",
+      "prompt": "Select the sentence free of colloquial intensifiers and vague quantifiers.",
+      "options": [
+        "The study looked at lots of schools and found really strong gains.",
+        "The study examined a bunch of schools and found totally impressive gains.",
+        "The study examined forty schools and recorded substantial reading gains.",
+        "The study checked out tons of schools and saw awfully good gains."
+      ],
+      "answer": 2,
+      "explanation": "'Examined forty schools' and 'substantial reading gains' maintain an authoritative academic register."
+    },
+    {
+      "theme": "tone",
+      "topic": "academic register",
+      "prompt": "Which sentence avoids pretentious jargon while staying formal?",
+      "options": [
+        "The firm leveraged synergistic paradigms to optimize core human-capital utilization.",
+        "The firm reorganized its teams to use staff expertise more effectively.",
+        "The firm totally shook up its setup so folks could work way better.",
+        "The firm operationalized a multifaceted ideation matrix for personnel."
+      ],
+      "answer": 1,
+      "explanation": "Formal academic writing should be clear and direct, never stuffed with hollow buzzwords or casual slang."
+    },
+    {
+      "theme": "tone",
+      "topic": "academic register",
+      "prompt": "Choose the sentence that addresses the reader respectfully.",
+      "options": [
+        "As you obviously already know, tuition costs have risen dramatically.",
+        "Anyone with common sense can see that tuition costs have risen dramatically.",
+        "Federal education data show that tuition costs have risen dramatically over the past decade.",
+        "Okay, we all agree that college costs way too much nowadays."
+      ],
+      "answer": 2,
+      "explanation": "Strong essays cite evidence instead of pressuring readers with 'as you obviously know' or 'anyone with common sense'."
+    },
+    {
+      "theme": "tone",
+      "topic": "academic register",
+      "prompt": "Identify the sentence suitable for formal academic prose.",
+      "options": [
+        "Cities should invest in bike lanes, crosswalks, wider sidewalks, etc.",
+        "Cities should invest in bike lanes, crosswalks, and wider sidewalks.",
+        "Cities should like invest in bike lanes and stuff for safety.",
+        "Cities oftentimes neglect bike lanes, which is not okay."
+      ],
+      "answer": 1,
+      "explanation": "Formal essays avoid trailing 'etc.', informal 'oftentimes' and 'like', and conversational labels such as 'not okay'."
+    },
+    {
+      "theme": "tone",
+      "topic": "academic register",
+      "prompt": "Which phrasing balances formality without sounding artificially stiff?",
+      "options": [
+        "One must recognize that when one ignores one's budget, one suffers.",
+        "Organizations that neglect budget controls quickly face cash shortages.",
+        "If you blow your budget, you are gonna end up broke.",
+        "I guess one sort of runs into money trouble without a budget."
+      ],
+      "answer": 1,
+      "explanation": "Naming the actual subject ('Organizations') sounds far more natural and persuasive than repeating 'one' four times."
+    },
+    {
+      "theme": "consistency",
+      "topic": "voice and register",
+      "prompt": "Choose the sentence with a consistent point of view.",
+      "options": [
+        "When a writer revises carefully, you catch gaps in logic that we might otherwise miss.",
+        "When a writer revises carefully, he or she catches gaps in logic that readers might miss.",
+        "When one revises carefully, you will catch gaps in your own logic.",
+        "When we revise carefully, they notice fewer gaps in logic."
+      ],
+      "answer": 1,
+      "explanation": "Do not shift between third person ('a writer'), second person ('you'), and first person ('we') inside the same sentence."
+    },
+    {
+      "theme": "consistency",
+      "topic": "voice and register",
+      "prompt": "Which sentence maintains a consistent formal register?",
+      "options": [
+        "The committee's fiscal projections are flawed because the assumptions are totally bogus.",
+        "The committee's fiscal projections are flawed because the underlying assumptions are outdated.",
+        "The committee's money guesses are flawed because the underlying assumptions are obsolete.",
+        "The committee's rigorous econometric model basically tanked in Q3."
+      ],
+      "answer": 1,
+      "explanation": "Keep diction level steady throughout; avoid jarring collisions such as 'fiscal projections' paired with 'totally bogus'."
+    },
+    {
+      "theme": "consistency",
+      "topic": "voice and register",
+      "prompt": "Select the sentence with consistent verb tense.",
+      "options": [
+        "During the experiment, the researchers weigh each sample and recorded its temperature.",
+        "During the experiment, the researchers weighed each sample and recorded its temperature.",
+        "During the experiment, the researchers weighed each sample and record its temperature.",
+        "During the experiment, the researchers are weighing each sample and recorded its temperature."
+      ],
+      "answer": 1,
+      "explanation": "Two actions occurring during the same past experiment should share the same past tense: 'weighed' and 'recorded'."
+    },
+    {
+      "theme": "consistency",
+      "topic": "voice and register",
+      "prompt": "Choose the revision that maintains a consistently serious tone.",
+      "options": [
+        "Rising hospital debt threatens rural clinics, though lawmakers act like it's no biggie.",
+        "Rising hospital debt threatens rural clinics, yet lawmakers have delayed emergency relief.",
+        "Rising hospital debt is a grave policy challenge—ha, good luck getting Congress to care.",
+        "Hospital insolvency jeopardizes critical care, so let's not freak out just yet."
+      ],
+      "answer": 1,
+      "explanation": "Pairing serious policy analysis with sarcasm or slang breaks the credibility of an essay."
+    },
+    {
+      "theme": "consistency",
+      "topic": "voice and register",
+      "prompt": "Which sentence keeps terminology consistent?",
+      "options": [
+        "The survey measures voter turnout, yet the conclusion blames low ballot-box vibes.",
+        "The survey measures voter turnout, yet the conclusion omits factors driving low voter turnout.",
+        "The survey measures civic attendance, yet the conclusion blames election apathy.",
+        "The poll measures voter participation, yet the final paragraph drops the term for civic stuff."
+      ],
+      "answer": 1,
+      "explanation": "Repeating the exact key concept ('voter turnout') ensures readers follow your logical comparison without confusion."
+    },
+    {
+      "theme": "consistency",
+      "topic": "voice and register",
+      "prompt": "Select the sentence with steady perspective.",
+      "options": [
+        "If students practice daily, you improve retention noticeably.",
+        "If students practice daily, they improve retention noticeably.",
+        "If students practice daily, one improves retention noticeably.",
+        "If students practice daily, we improve their retention noticeably."
+      ],
+      "answer": 1,
+      "explanation": "Keep the pronoun aligned with the plural third-person subject 'students': use 'they'."
+    },
+    {
+      "theme": "assertiveness",
+      "topic": "confident voice",
+      "prompt": "Choose the most assertive yet defensible claim.",
+      "options": [
+        "In my humble opinion, it might perhaps seem that mentoring could possibly help retention.",
+        "Structured mentoring programs often improve employee retention during the first year.",
+        "Structured mentoring programs absolutely guarantee zero employee turnover forever.",
+        "I personally sort of feel that mentoring is probably a somewhat decent idea."
+      ],
+      "answer": 1,
+      "explanation": "Strong essays avoid both timid hedging stacks ('might perhaps seem') and reckless absolutes ('guarantee zero…forever')."
+    },
+    {
+      "theme": "assertiveness",
+      "topic": "confident voice",
+      "prompt": "Which option converts weak passive voice into a direct active statement?",
+      "options": [
+        "The final safety recommendation was rejected by the executive board.",
+        "A rejection of the final safety recommendation was made by the board.",
+        "The executive board rejected the final safety recommendation.",
+        "It was decided by the executive board that the recommendation would be rejected."
+      ],
+      "answer": 2,
+      "explanation": "Active voice names the actor first and delivers the verb directly: 'The executive board rejected…'"
+    },
+    {
+      "theme": "assertiveness",
+      "topic": "confident voice",
+      "prompt": "Select the sentence that cuts needless self-reference.",
+      "options": [
+        "I think I believe that the author's conclusion ignores seasonal demand shifts.",
+        "In my view, I feel that it seems the author ignores seasonal demand shifts.",
+        "The author's conclusion ignores seasonal demand shifts.",
+        "To me personally, the author's conclusion appears to maybe ignore seasonal demand shifts."
+      ],
+      "answer": 2,
+      "explanation": "Readers already know the essay reflects your viewpoint; removing 'I think' makes the analytical claim sharper."
+    },
+    {
+      "theme": "assertiveness",
+      "topic": "confident voice",
+      "prompt": "Which analytical verb best strengthens a critique of faulty logic?",
+      "options": [
+        "The editorial says that correlation equals causation.",
+        "The editorial conflates correlation with causation.",
+        "The editorial talks about correlation and causation together.",
+        "The editorial puts correlation next to causation."
+      ],
+      "answer": 1,
+      "explanation": "Precise evaluative verbs like 'conflates', 'overlooks', or 'misconstrues' state an analytical critique with authority."
+    },
+    {
+      "theme": "assertiveness",
+      "topic": "confident voice",
+      "prompt": "Choose the strongest, most measured rebuttal.",
+      "options": [
+        "The mayor's plan is completely idiotic and destroys every neighborhood.",
+        "The mayor's plan underestimates maintenance costs across aging neighborhoods.",
+        "Maybe the mayor's plan could possibly be a tiny bit expensive, perhaps.",
+        "I hate to say it, but the mayor's plan might not be totally great."
+      ],
+      "answer": 1,
+      "explanation": "Assertive writing attacks the flaw specifically ('underestimates maintenance costs') without resorting to insults or timidity."
+    },
+    {
+      "theme": "assertiveness",
+      "topic": "confident voice",
+      "prompt": "Pick the sentence with the most direct analytical structure.",
+      "options": [
+        "There is a failure on the part of the report to examine alternative causes.",
+        "The report fails to examine alternative causes.",
+        "Alternative causes happen to be left unexamined by the report's approach.",
+        "What could be seen as missing in the report is an examination of alternative causes."
+      ],
+      "answer": 1,
+      "explanation": "Putting 'The report fails' up front delivers a crisp, unmistakable thesis with zero padding."
+    },
+    {
+      "theme": "vividness",
+      "topic": "sentence variety",
+      "prompt": "Which passage demonstrates the best variety in sentence length and rhythm?",
+      "options": [
+        "The city raised parking fees in June. The city cut bus fares in July. The city added bike lanes in August. The city saw ridership rise in September.",
+        "After raising parking fees in June, the city cut bus fares and added protected bike lanes over the summer. Ridership surged.",
+        "The city raised parking fees in June, and it cut bus fares in July, and it added bike lanes in August, and ridership rose.",
+        "Raising parking fees happened. Cutting bus fares happened. Adding bike lanes happened. Rising ridership happened."
+      ],
+      "answer": 1,
+      "explanation": "Pairing one longer complex sentence with a punchy two-word follow-up ('Ridership surged.') creates rhythm and emphasis."
+    },
+    {
+      "theme": "vividness",
+      "topic": "sentence variety",
+      "prompt": "Choose the revision that avoids repetitive sentence openings.",
+      "options": [
+        "The proposal promised faster permitting. The proposal ignored staffing limits. The proposal stalled in committee.",
+        "The proposal promised faster permitting, yet it ignored staffing limits. By autumn, it had stalled in committee.",
+        "The proposal promised faster permitting. It promised lower fees. It promised clearer timelines.",
+        "The proposal was fast. The proposal was flawed. The proposal was tabled."
+      ],
+      "answer": 1,
+      "explanation": "Combining clauses with 'yet' and opening the next sentence with a time phrase ('By autumn') eliminates monotonous 'The proposal…' starts."
+    },
+    {
+      "theme": "vividness",
+      "topic": "sentence variety",
+      "prompt": "Which option best avoids repeating the same key noun?",
+      "options": [
+        "The regulation targets emissions, though the regulation gives exemptions that weaken the regulation.",
+        "The regulation targets emissions, yet its built-in exemptions weaken its reach.",
+        "The regulation targets emissions, and this regulation has exemptions inside the regulation.",
+        "The rule is a regulation that regulates emissions with regulation exemptions."
+      ],
+      "answer": 1,
+      "explanation": "Replacing the repeated noun with precise pronouns and fresh phrasing keeps the prose crisp and energetic."
+    },
+    {
+      "theme": "vividness",
+      "topic": "sentence variety",
+      "prompt": "Select the sentence that uses an interrupter effectively for emphasis.",
+      "options": [
+        "The merger promised savings and the savings never materialized.",
+        "The merger promised quick savings—savings that never materialized.",
+        "The merger promised savings. Quick savings were promised. They never materialized.",
+        "The merger, it promised savings, and they never came."
+      ],
+      "answer": 1,
+      "explanation": "A well-placed em dash spotlights the ironic contrast cleanly without bloating the sentence."
+    },
+    {
+      "theme": "vividness",
+      "topic": "sentence variety",
+      "prompt": "Which opener adds variety to a paragraph of subject-first sentences?",
+      "options": [
+        "Critics argue that tuition freezes strain department budgets.",
+        "Many critics argue that tuition freezes strain department budgets.",
+        "Citing rising lab expenses, critics argue that tuition freezes strain department budgets.",
+        "The critics themselves argue that tuition freezes strain department budgets."
+      ],
+      "answer": 2,
+      "explanation": "Opening with a concise participial phrase ('Citing rising lab expenses') varies syntax and adds supporting context immediately."
+    },
+    {
+      "theme": "vividness",
+      "topic": "sentence variety",
+      "prompt": "Choose the most engaging, varied compound-complex sentence.",
+      "options": [
+        "Remote work saves time and it widens hiring pools and some managers worry about cohesion.",
+        "Although remote work saves commute time and widens hiring pools, some managers still worry that teams lose cohesion.",
+        "Remote work saves time. Remote work widens hiring pools. Some managers worry about cohesion.",
+        "Remote work saves time, widens hiring pools, worries managers about cohesion."
+      ],
+      "answer": 1,
+      "explanation": "Subordinating the advantage with 'Although' builds a logical hierarchy and produces a graceful, varied cadence."
+    }
+  ]
+}

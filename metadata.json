@@ -1,0 +1,6 @@
+{
+  "name": "Sentence Skills",
+  "description": "Offline GRE and GMAT essay sentence-skills study app covering eight themes, lessons, drills, and mistake review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

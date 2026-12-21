@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none';">
+  <meta name="description" content="Offline GRE and GMAT essay sentence-skills study app covering eight themes, lessons, drills, and mistake review.">
+  <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111418" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Sentence Skills</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="header-inner">
+        <button type="button" id="brand-button" class="brand-button" aria-label="Sentence Skills home">
+          <img src="./icons/icon-192.png" alt="" class="brand-icon" width="32" height="32">
+          <span class="brand-title">Sentence Skills</span>
+        </button>
+
+        <div class="header-actions">
+          <span id="offline-indicator" class="offline-badge" hidden>Offline</span>
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-button"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+            title="Toggle light or dark mode">
+            <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="main-content" tabindex="-1">
+      <div id="status-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+      <div id="app-root">
+        <section class="state-panel" aria-live="polite">
+          <p class="state-title">Loading study guide…</p>
+          <p class="state-copy">Preparing offline lessons and practice drills.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <p>GRE &amp; GMAT Essay Practice · Stored on this device · Zero network use</p>
+    </footer>
+  </div>
+
+  <div
+    id="reset-modal"
+    class="modal-backdrop"
+    role="alertdialog"
+    aria-modal="true"
+    aria-labelledby="reset-modal-title"
+    aria-describedby="reset-modal-desc"
+    hidden>
+    <div class="modal-card">
+      <h2 id="reset-modal-title" class="modal-title">Reset all progress?</h2>
+      <p id="reset-modal-desc" class="modal-copy">
+        This will permanently clear your mastered questions and mistake review list stored on this device. Your light or dark mode preference will be kept.
+      </p>
+      <div class="modal-actions">
+        <button type="button" id="reset-cancel-btn" class="btn btn-secondary">Cancel</button>
+        <button type="button" id="reset-confirm-btn" class="btn btn-danger">Reset progress</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
